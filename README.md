@@ -91,6 +91,7 @@ All the lists in this page are either in alphabetical order or chronological ord
 #### Tutorials
 
 - [Parallel Computing Training Tutorials](https://hpc.llnl.gov/training/tutorials) - Lawrence Livermore National Laboratory
+- [PTX Puzzles: GPU Memory-Model Synchronization Exercises](https://github.com/ShreshthRajan/ptx-puzzles) - Shreshth Rajan
 
 #### Position Papers
 
